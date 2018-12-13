@@ -1,0 +1,1 @@
+![CGT Logo](https://www.tourismewallonie.be/sites/default/files/cgt_png_0.png)
