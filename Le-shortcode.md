@@ -1,0 +1,29 @@
+Le **shortcode** pour ajouter une liste d'offre dans une page ou un post dans Wordpress.
+
+Le minimum à déclarer pour que ça fonctionne
+```php
+[pivot_shortcode query='QRY-1B-0000-0001' type='hebergement']
+```
+Ensuite, il est possible d'ajouter d'autres paramètres
+
+| Paramètres    | Valeur        | Requis |
+| ------------- | ------------- | ------ |
+| `query` = le même principe que pour les pages | une Query prédéfinie dans Pivot (même système que pour les pages) | &#10004; |
+| `type` | une des valeurs disponible dans "Parent Category" là où sont gérer les types d'offres | &#10004; |
+| `nboffers` =  le nombre d'offres à afficher | un chiffre, si pas spécifié c'est **3** par défaut | &#10008; |
+| `filterurn` | **URN** (champ) sur lequel il faut filtrer | &#10008; |
+| `operator` = opérateur de comparaison du champs | _equal_, _notequal_, _like_, _notlike_, _lesser_, _lesserequal_, _greater_, _greaterequal_ | &#10008; |
+| `filtervalue` = la valeur recherchée | un chiffre / un mot | &#10008; |
+| `sort` = triage aléatoire | **shuffle** ou rien | &#10008; |
+
+### Exemples concrets:
+
+Affiche **8** offres d'hébergement **aléatoirement** et filtré sur le faite que ce soit des **Gîtes**
+```php
+[pivot_shortcode query='QRY-1B-0000-0001' type='hebergement' nboffers='8' filterurn ='urn:typ:2' sort='shuffle']
+```
+
+Affiche **6** offres d'hébergement **aléatoirement** et filtré sur une **capacité de base** **> ou =** à **8**
+```php
+[pivot_shortcode query='QRY-1B-0000-0001' type='hebergement' nboffers='8' filterurn ='urn:fld:capbase' operator='greaterequal' filtervalue='8' sort='shuffle']
+```
