@@ -12,8 +12,8 @@ Ensuite, il est possible d'ajouter d'autres paramètres
 | `type` | une des valeurs disponible dans "Parent Category" là où sont gérer les types d'offres | &#10004; |
 | `nboffers` =  le nombre d'offres à afficher | un chiffre, si pas spécifié c'est **3** par défaut | &#10008; |
 | `filterurn` | **URN** (champ) sur lequel il faut filtrer | &#10008; |
-| `operator` = opérateur de comparaison du champs | _equal_, _notequal_, _like_, _notlike_, _lesser_, _lesserequal_, _greater_, _greaterequal_ | &#10008; // &#10004; en fonction du type de l'**URN** |
-| `filtervalue` = la valeur recherchée | un chiffre / un mot | &#10008; // &#10004; en fonction du type de l'**URN** |
+| `operator` = opérateur de comparaison du champs | _equal_, _notequal_, _like_, _notlike_, _lesser_, _lesserequal_, _greater_, _greaterequal_ | &#10008; // &#10004; [en fonction du `type` de l'**URN**](La-gestion-des-filtres#liste-des-type-durn-possible-ou-non) |
+| `filtervalue` = la valeur recherchée | un chiffre / un mot | &#10008; // &#10004; [en fonction du `type` de l'**URN**](La-gestion-des-filtres#liste-des-type-durn-possible-ou-non) |
 | `sort` = triage aléatoire | **shuffle** ou rien | &#10008; |
 
 ### Exemples concrets:
@@ -27,3 +27,5 @@ Affiche **6** offres d'hébergement **aléatoirement** et filtré sur une **capa
 ```php
 [pivot_shortcode query='QRY-1B-0000-0001' type='hebergement' nboffers='8' filterurn ='urn:fld:capbase' operator='greaterequal' filtervalue='8' sort='shuffle']
 ```
+
+En cas d'erreur d'écriture du shortcode, un message d'avertissement apparaîtra en passant sur la vue du post ou de la page.
