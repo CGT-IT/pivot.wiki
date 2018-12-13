@@ -42,6 +42,11 @@ En fonction du `type` de l'**URN**, ce champ `Operator` aura un comportement dif
 
 ### Exemples de filtre
 
+* Tout ce qui est Équipements/Services seront de `type` "Boolean". Ce qui veut dire qu'on test que ça existe oui ou non. En fournissant l'URN le système peut donc déduire le reste. Pour afficher ajouter un filtre permettant de savoir si le **Wi-Fi** est disponible il faudra ajouter l'URN **urn:fld:eqpsrv:accwebwifi**
+* Pour avoir la possibilité de filtrer une page pour afficher les **Gîtes** & les **Chambres d'hôtes**, il faudra ajouter 2 URN: **urn:typ:2** et **urn:typ:3**
+* Pour filtrer sur la liste des **communes** attachées à l'organisme touristique, il faudra ajouter l'URN **urn:fld:adrcom**
+* Pour laisser le visiteur filtrer sur les hébergements d'une **capacité** **plus grande ou égale** à X personnes, il faudra ajouter l'URN **urn:fld:capbase** et mettre l'`operateur` à _greaterequal_.
+
 
 
 
