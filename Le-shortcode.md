@@ -1,4 +1,4 @@
-Le **shortcode** pour ajouter une liste d'offre dans une page ou un post dans Wordpress.
+Le **shortcode** pour ajouter une liste d'offres dans une page ou un post dans Wordpress.
 
 Le minimum à déclarer pour que ça fonctionne
 ```php
@@ -12,8 +12,8 @@ Ensuite, il est possible d'ajouter d'autres paramètres
 | `type` | une des valeurs disponible dans "Parent Category" là où sont gérer les types d'offres | &#10004; |
 | `nboffers` =  le nombre d'offres à afficher | un chiffre, si pas spécifié c'est **3** par défaut | &#10008; |
 | `filterurn` | **URN** (champ) sur lequel il faut filtrer | &#10008; |
-| `operator` = opérateur de comparaison du champs | _equal_, _notequal_, _like_, _notlike_, _lesser_, _lesserequal_, _greater_, _greaterequal_ | &#10008; |
-| `filtervalue` = la valeur recherchée | un chiffre / un mot | &#10008; |
+| `operator` = opérateur de comparaison du champs | _equal_, _notequal_, _like_, _notlike_, _lesser_, _lesserequal_, _greater_, _greaterequal_ | &#10008; // &#10004; en fonction du type de l'**URN** |
+| `filtervalue` = la valeur recherchée | un chiffre / un mot | &#10008; // &#10004; en fonction du type de l'**URN** |
 | `sort` = triage aléatoire | **shuffle** ou rien | &#10008; |
 
 ### Exemples concrets:
