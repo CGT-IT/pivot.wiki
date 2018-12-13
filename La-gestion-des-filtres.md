@@ -34,11 +34,10 @@ En fonction du `type` de l'**URN**, ce champ `Operator` aura un comportement dif
 | Panel |  |  |
 | Type de champ |  |  |
 | HMultiChoice |  |  |
-
+| Subcategory |  |  |
 
 
 ***
-
 
 ### Exemples de filtre
 
