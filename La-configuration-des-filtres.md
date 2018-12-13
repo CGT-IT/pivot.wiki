@@ -9,7 +9,7 @@ Liste des `type` d'**URN** possible ou non:
 
 | Cas 1 | Cas 2 | Cas 3 |
 | ----------- | -------------------------------- | ------------------- |
-| Choice | Boolean | Voir liste des opérateurs de comparaison |
+| Choice | Boolean | Il faut choisir un des opérateurs de comparaison: equal, notequal, like, notlike, lesser, lesserequal, greater, greaterequal |
 | MultiChoice | Type |  |
 | Object | Value |  |
 | Panel |  |  |
