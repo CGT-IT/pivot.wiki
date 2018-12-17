@@ -2,7 +2,7 @@
 
 Il faut donc être au courant de ce qu'on fait avant de modifier.
 
-Par défaut, les types d'offres sont rassemblés dans des catégories.
+Par défaut, les types d'offres sont rassemblés dans des catégories. En tête de tableau en gras le nom de ces catégories.
 
 | hebergement | activite | ... |
 | ----------- | -------- | --- |
