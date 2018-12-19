@@ -17,8 +17,8 @@ Dans "Manage pages", il est possible d'`ajouter`, `modifier` ou `supprimer` une 
 * **Type** = définir le type de la Query
     > permet de dire au système la catégorie de type d'offres qui se trouve dans la Query
 * **Path** = l'url d'accès à la page 
-    > (par exemple campings si tu veux une page qui n'affiche que les campings)
-On retrouvera donc avec une page campings accessible à l'url www.ma-maison-de-tourisme.be/campings
+    > (par exemple `campings` si on veut une page qui n'affiche que les campings)
+On se retrouvera donc avec une page campings accessible à l'url www.ma-maison-de-tourisme.be/campings
 * **Title** = Le titre de la page qui sera visible pour tous
 * la case **Show map** pour afficher une carte ou non sur la page de listing des offres.
 * **Sort mode** pour choisir le mode de triage 
