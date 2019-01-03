@@ -1,6 +1,9 @@
+Les types d'offres sont rassemblées dans des catégories (par défaut: `herbegement` / `activite` / `default` /...). [Ces offres sont censées avoir un maximum de champs en commun.](Gérer-les-types-d'offres)
 
-Il ne faut pas modifier l'original. Si vous souhaitez modifier le template par défaut, 
-\> Cloner l'existant à la racine de votre thème
+**3 templates** sont à créer ou à customiser par catégorie (le listing + vignette et le détail)
+Il ne faut pas modifier l'original. Si vous souhaitez modifier le(s) template(s) par défaut, 
+
+\> Cloner l(es)'existant(s) à la racine de votre thème
 
 Il en faut 3 par catégorie structurés de la façon suivante:
 1. pivot-**nomdelacategorie**-list-template.php
