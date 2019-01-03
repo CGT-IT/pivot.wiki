@@ -4,12 +4,12 @@ Il faut donc être au courant de ce qu'on fait avant de modifier.
 
 Par défaut, les types d'offres sont rassemblés dans des catégories. En tête de tableau en gras le nom de ces catégories.
 
-| hebergement | activite | ... |
+| hebergement | activite | default |
 | ----------- | -------- | --- |
-| Hôtel | Evénement |  |
-| Gîte |  |  |
-| Chambre d'hôtes |  |  |
-| Meublé |  |  |
+| Hôtel | Evénement | Découverte et Divertissement |
+| Gîte |  | Producteur |
+| Chambre d'hôtes |  | Artisan |
+| Meublé |  | Point d'intérêt |
 | Camping |  |  |
 | Budget Holiday |  |  |
 | Village de vacances |  |  |
