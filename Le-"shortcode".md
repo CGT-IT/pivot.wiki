@@ -29,3 +29,5 @@ Affiche **6** offres d'hébergement **aléatoirement** et filtré sur une **capa
 ```
 
 En cas d'erreur d'écriture du shortcode, un message d'avertissement apparaîtra en passant sur la vue du post ou de la page.
+
+Et sinon un "constructeur" de shortcode est disponible en bas des pages d'éditions des pages / posts
