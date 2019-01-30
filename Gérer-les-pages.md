@@ -27,4 +27,4 @@ On se retrouvera donc avec une page campings accessible à l'url www.ma-maison-d
   * _shuffle_ = aléatoire
   > si ascending  ou descending , il faut fournir l'identifiant du champ sur lequel on trie (**URN** ex: urn:fld:nomofr)
 
-Si après création d'une page, vous trouvez les pages de détail d'une offre en **404, juste éditer et sauver cette même page sans rien changer**
+Si après création d'une page, vous trouvez les pages de détails d'une offre en **404, juste éditer et sauver cette même page sans rien changer**
