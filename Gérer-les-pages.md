@@ -20,7 +20,6 @@ Dans "Manage pages", il est possible d'`ajouter`, `modifier` ou `supprimer` une 
     > (par exemple `campings` si on veut une page qui n'affiche que les campings)
 On se retrouvera donc avec une page campings accessible à l'url www.ma-maison-de-tourisme.be/campings
 * **Title** = Le titre de la page qui sera visible pour tous
-* la case **Show map** pour afficher une carte ou non sur la page de listing des offres.
 * **Sort mode** pour choisir le mode de triage 
   * _ascending_ = A -> Z
   * _descending_ = Z -> A
