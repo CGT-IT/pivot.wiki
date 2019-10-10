@@ -16,6 +16,7 @@ Dans "Manage pages", il est possible d'`ajouter`, `modifier` ou `supprimer` une 
     > (un exemple de query: QRY-1B-0000-0001)
 * **Type** = définir le type de la Query
     > permet de dire au système la catégorie de type d'offres qui se trouve dans la Query
+* **Montrer la carte** = définir si on montre la carte par défaut ou non
 * **Path** = l'url d'accès à la page 
     > (par exemple `campings` si on veut une page qui n'affiche que les campings)
 On se retrouvera donc avec une page campings accessible à l'url www.ma-maison-de-tourisme.be/campings
@@ -26,4 +27,4 @@ On se retrouvera donc avec une page campings accessible à l'url www.ma-maison-d
   * _shuffle_ = aléatoire
   > si ascending  ou descending , il faut fournir l'identifiant du champ sur lequel on trie (**URN** ex: urn:fld:nomofr)
 
-Si après création d'une page, vous trouvez les pages de détails d'une offre en **404, juste éditer et sauver cette même page sans rien changer**
+**BUG connu**: Si après création d'une page, vous trouvez les pages de détails d'une offre en **404, juste éditer et sauver cette même page sans rien changer** (c'est un problème de cache qu'on arrive pas à résoudre)
