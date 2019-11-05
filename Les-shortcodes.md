@@ -1,4 +1,4 @@
-## Le shortcode pivot_shortcode
+## Le shortcode "pivot_shortcode"
 Pour ajouter une liste d'offres dans une page ou un post dans Wordpress.
 
 Le minimum à déclarer pour que ça fonctionne
