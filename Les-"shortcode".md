@@ -1,4 +1,5 @@
-Le **shortcode** pour ajouter une liste d'offres dans une page ou un post dans Wordpress.
+## Le shortcode pivot_shortcode
+Pour ajouter une liste d'offres dans une page ou un post dans Wordpress.
 
 Le minimum à déclarer pour que ça fonctionne
 ```php
@@ -31,3 +32,13 @@ Affiche **6** offres d'hébergement **aléatoirement** et filtré sur une **capa
 En cas d'erreur d'écriture du shortcode, un message d'avertissement apparaîtra en passant sur la vue du post ou de la page.
 
 **Et sinon un "constructeur" de shortcode est disponible en bas des pages d'éditions des pages / posts**
+
+## Le shortcode "pivot_shortcode_offer_details"
+Pour afficher les détails d'une offre spécifique dans une page ou un post dans Wordpress.
+
+Ce qu'il faut déclarer pour que ça fonctionne
+```php
+[pivot_shortcode_offer_details offerid='XXX_XXXX_XXXXXXXX']
+```
+Le paramètre **offerid** étant l'ID PIVOT de l'offre.
+
