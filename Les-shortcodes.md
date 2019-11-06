@@ -25,7 +25,7 @@ Affiche **8** offres d'hébergement **aléatoirement** et filtré sur le faite q
 [pivot_shortcode query='QRY-1B-0000-0001' type='hebergement' nboffers='8' filterurn ='urn:typ:2' sortmode='shuffle']
 ```
 
-Affiche **6** offres d'hébergement **aléatoirement** et filtré sur une **capacité de base** **> ou =** à **8**
+Affiche **6** offres d'hébergement trié par **ordre croissant** sur le **nom** et filtré sur une **capacité de base** **> ou =** à **8**
 ```php
 [pivot_shortcode query='QRY-1B-0000-0001' type='hebergement' nboffers='8' filterurn ='urn:fld:capbase' operator='greaterequal' filtervalue='8' sortmode='ASC' sortfield='urn:fld:nomofr']
 ```
