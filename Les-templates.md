@@ -67,12 +67,22 @@ Following lines should be included in ***.details-part-template.php**
 Following lines should be included in ***.details-template.php**
 
 ```php
-// To get $offre object
-<?php $offre = _get_offer_details(); ?>
-// Add metadata to HTML page (for FB, twitter, google)
-<?php _add_meta_data($offre, 'details'); ?>
-// Add default header to the page
-<?php get_header(); ?>
+<?php global $offre_meta_data; ?>
+<!--if offer comes from url or by arguments-->
+<?php if(isset($args->estActive)): ?>
+  <?php $offre = $args; ?>
+<?php else: ?>
+  <?php $offre = _get_offer_details(); ?>
+  <?php _check_is_offer_active($offre); ?>
+  <?php _add_meta_data($offre, 'details'); ?>
+  <?php get_header(); ?>
+<?php endif;?>
+```
+And ending with
+```php
+<?php if(!isset($args->estActive)): ?>
+  <?php get_footer(); ?>
+<?php endif;?>
 ```
 **Just browse default template to see how it's build.**
 
